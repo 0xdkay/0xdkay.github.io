@@ -1,5 +1,20 @@
 - year: 2026
   papers:
+    - title: "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents"
+      id: "2026-5-hyenas-scalable-repository-wide-vulnerability-discovery-with-coordinated-agents"
+      date: "2026-12-02"
+      authors: "HyungSeok Han, <strong>Dongkwan Kim</strong>, Eunsoo Kim, Yechan Bae, Cen Zhang, Sarah Fakhoury, Saikat Chakraborty, Xiang Mei, Kyle Thompson, Nikhil Swamy, Taesoo Kim"
+      venue: "arXiv"
+      topics: [ai-security]
+      keywords: "Hyenas repository-wide vulnerability discovery coordinated agents LLM agents auditors code enrichment static validation PoC generation prover plugins scheduling Windows Linux kernel CVE CyberGym"
+      links:
+        - type: pdf
+          url: "https://arxiv.org/pdf/2612.04546"
+        - type: arxiv
+          url: "https://arxiv.org/abs/2612.04546"
+        - type: bibtex
+          url: "han-2026-hyenas"
+
     - title: "COIN: A Live, Large-scale Benchmark for Semantics-to-Input Code Reasoning"
       id: "2026-4-coin-a-live-large-scale-benchmark-for-semantics-to-input-code-reasoning"
       date: "2026-10-24"

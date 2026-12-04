@@ -1,3 +1,15 @@
+han-2026-hyenas: |
+  @Article{han:hyenas,
+    title         = {{Hyenas}: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents},
+    author        = {HyungSeok Han and Dongkwan Kim and Eunsoo Kim and Yechan Bae and Cen Zhang and Sarah Fakhoury and Saikat Chakraborty and Xiang Mei and Kyle Thompson and Nikhil Swamy and Taesoo Kim},
+    year          = 2026,
+    eprint        = {2612.04546},
+    archivePrefix = {arXiv},
+    primaryClass  = {cs.CR},
+    note          = {Cross-listed in cs.AI},
+    url           = {https://arxiv.org/abs/2612.04546},
+  }
+
 kim-2026-coin: |
   @InProceedings{kim-etal-2026-coin,
     title     = {{COIN}: A Live, Large-scale Benchmark for Semantics-to-Input Code Reasoning},
