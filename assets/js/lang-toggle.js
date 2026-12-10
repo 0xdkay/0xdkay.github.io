@@ -38,11 +38,10 @@ document.addEventListener('DOMContentLoaded', function() {
     if (options.persist !== false) {
       writeLang(lang);
     }
-    var current = lang === 'ko' ? '한국어' : 'English';
     var target = lang === 'ko' ? 'English' : 'Korean';
-    btn.querySelector('span').textContent = current;
-    btn.setAttribute('aria-label', 'Content language: ' + current + '. Switch to ' + target);
-    btn.setAttribute('title', 'Content language: ' + current + '. Switch to ' + target);
+    btn.querySelector('span').textContent = lang === 'ko' ? 'EN' : 'KR';
+    btn.setAttribute('aria-label', 'Switch to ' + target);
+    btn.setAttribute('title', 'Switch to ' + target);
 
     var searchInput = document.getElementById('search-input');
     if (searchInput) {
